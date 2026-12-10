@@ -175,12 +175,12 @@ body.theme-m .card:hover { box-shadow: 0 10px 22px rgba(46, 117, 182, 0.18); }
 
 .letter.short { min-height: 0; }
 .card .ph { display: grid; place-items: center; width: 100%; aspect-ratio: 3 / 2; font-size: 44px; border-radius: 10px; margin-bottom: 10px; background: linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(0, 0, 0, 0.04)); }
-.person-nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 56px; }
-.btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.person-nav { display: flex; justify-content: center; margin-top: 56px; }
 .foot .btn, .foot a.btn { margin-top: 6px; }
 .team-link { margin-top: 28px; }
-.team-link a, .team-names a { color: var(--accent); font-weight: 600; }
-.team-names { font-size: 14px; line-height: 2; }
+.team-link a { color: var(--accent); font-weight: 600; }
+.initial { overflow: hidden; }
+.initial img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block; }
 
 /* ---------- Keyframes ---------- */
 @keyframes bob { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-12px) rotate(2deg); } }

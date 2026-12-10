@@ -9,7 +9,7 @@
    ===================================================================== */
 const TEAM = [
   {
-    id: "laiza", name: "Laiza", gender: "f", role: "manager",
+    id: "laiza", name: "Lai", photo: "Laiza.jpg", gender: "f", role: "manager",
     tagline: "Our manager",
     message: "Thank you for guiding the team with so much care. Wishing you a calm, bright and merry season.",
     interests: [
@@ -22,7 +22,7 @@ const TEAM = [
     ]
   },
   {
-    id: "srini", name: "Srini", gender: "m", role: "lead",
+    id: "srini", name: "Srini", photo: "Srini.jpg", gender: "m", role: "lead",
     tagline: "Team lead",
     message: "Thanks for leading by example. Wishing you and your family a wonderful holiday season.",
     interests: [
@@ -33,7 +33,7 @@ const TEAM = [
     ]
   },
   {
-    id: "sapan", name: "Sapan", gender: "m", role: "lead",
+    id: "sapan", name: "Sapan", photo: "Sapan.png", gender: "m", role: "lead",
     tagline: "Team lead",
     message: "Thanks for keeping everything running smoothly. Enjoy the road ahead and a very merry Christmas.",
     interests: [
@@ -44,7 +44,7 @@ const TEAM = [
     ]
   },
   {
-    id: "vikas", name: "Vikas", gender: "m", role: "lead",
+    id: "vikas", name: "Vikas", photo: "Vikas.jpg", gender: "m", role: "lead",
     tagline: "Team lead",
     message: "Thanks for the support and good energy. May the season bring you peace and wonderful views.",
     interests: [
@@ -57,7 +57,7 @@ const TEAM = [
     ]
   },
   {
-    id: "adrian", name: "Adrian", gender: "m", role: "member",
+    id: "adrian", name: "Adri", photo: "Adrian.jpg", gender: "m", role: "member",
     tagline: "Team member",
     message: "Wishing you great coffee, great tacos and great music this Christmas.",
     interests: [
@@ -71,7 +71,7 @@ const TEAM = [
     ]
   },
   {
-    id: "alejandro-f", name: "Alejandro F.", gender: "m", role: "member",
+    id: "alejandro-f", name: "Ale F.", photo: "Alejandro F..png", gender: "m", role: "member",
     tagline: "Team member",
     message: "May your Christmas be out of this world. Save some carnitas for the grill!",
     interests: [
@@ -84,7 +84,7 @@ const TEAM = [
     ]
   },
   {
-    id: "alejandro-g", name: "Alejandro G.", gender: "m", role: "member",
+    id: "alejandro-g", name: "Ale G.", photo: "Alejandro G..png", gender: "m", role: "member",
     tagline: "Team member",
     message: "Wishing you strong beats, good books and a very merry Christmas.",
     interests: [
@@ -98,7 +98,7 @@ const TEAM = [
     ]
   },
   {
-    id: "daniel", name: "Daniel", gender: "m", role: "member",
+    id: "daniel", name: "Dani", photo: "Daniel.png", gender: "m", role: "member",
     tagline: "Team member",
     message: "Wishing you sweet treats, good games and plenty of Dr Pepper this holiday.",
     interests: [
@@ -113,7 +113,7 @@ const TEAM = [
     ]
   },
   {
-    id: "jourguen", name: "Jourguen", gender: "m", role: "member",
+    id: "jourguen", name: "Jour", photo: "Jourguen.jpg", gender: "m", role: "member",
     tagline: "Team member",
     message: "Happy holidays! Time for games, great music and some well-earned rest with the dachshunds.",
     interests: [
@@ -127,7 +127,7 @@ const TEAM = [
     ]
   },
   {
-    id: "andrea", name: "Andrea", gender: "f", role: "member",
+    id: "andrea", name: "Andy", photo: "Andrea.jpg", gender: "f", role: "member",
     tagline: "Team member",
     message: "Wishing you blooming gardens, colorful beads and a warm cup of coffee this Christmas.",
     interests: [
@@ -140,7 +140,7 @@ const TEAM = [
     ]
   },
   {
-    id: "gabriela", name: "Gabriela", gender: "f", role: "member",
+    id: "gabriela", name: "Gabi", photo: "Gabriela.jpg", gender: "f", role: "member",
     tagline: "Team member",
     message: "Wishing you new adventures, great shawarma and many more places to explore.",
     interests: [
@@ -153,7 +153,7 @@ const TEAM = [
     ]
   },
   {
-    id: "gimena", name: "Gimena", gender: "f", role: "member",
+    id: "gimena", name: "Gime", photo: "Gimena.jpg", gender: "f", role: "member",
     tagline: "Team member",
     message: "Happy birthday month and Merry Christmas! Wishing you sunny days, cookies and many photos.",
     interests: [
@@ -167,7 +167,7 @@ const TEAM = [
     ]
   },
   {
-    id: "kanika", name: "Kanika", gender: "f", role: "member",
+    id: "kanika", name: "Kanika", photo: "Kanika.png", gender: "f", role: "member",
     tagline: "Team member",
     message: "Wishing you peaceful days, green gardens and lots of family time this season.",
     interests: [
@@ -178,7 +178,7 @@ const TEAM = [
     ]
   },
   {
-    id: "millena", name: "Millena", gender: "f", role: "member",
+    id: "millena", name: "Millena", photo: "Millena.jpg", gender: "f", role: "member",
     tagline: "Team member",
     message: "Wishing you soft pink moments, blooming gardens and a very romantic Christmas.",
     interests: [
@@ -190,7 +190,7 @@ const TEAM = [
     ]
   },
   {
-    id: "nivitha", name: "Nivitha", gender: "f", role: "member",
+    id: "nivitha", name: "Nivitha", photo: "Nivitha.jpg", gender: "f", role: "member",
     tagline: "Team member",
     message: "Wishing you beautiful sunrises, green plants and lots of fun with friends.",
     interests: [
@@ -202,7 +202,7 @@ const TEAM = [
     ]
   },
   {
-    id: "rocio", name: "Rocío", gender: "f", role: "member",
+    id: "rocio", name: "Roci", photo: "Rocio.jpg", gender: "f", role: "member",
     tagline: "Team member",
     message: "Wishing you sunny beaches, great music and a very merry, warm Christmas.",
     interests: [
@@ -214,7 +214,7 @@ const TEAM = [
     ]
   },
   {
-    id: "valery", name: "Valery", gender: "f", role: "member",
+    id: "valery", name: "Vale", photo: "Valery.jpg", gender: "f", role: "member",
     tagline: "Team member",
     message: "Wishing you new cultures, new flavors and the world at your feet. Merry Christmas!",
     interests: [
@@ -227,7 +227,7 @@ const TEAM = [
     ]
   },
   {
-    id: "yanit", name: "Yanit", gender: "f", role: "member",
+    id: "yanit", name: "Yanit", photo: "Yanit.jpg", gender: "f", role: "member",
     tagline: "Team member",
     message: "Wishing you dancing, mimosas and a magical Christmas worthy of Middle-earth.",
     interests: [

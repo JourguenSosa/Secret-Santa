@@ -31,9 +31,23 @@ function themeFor(person) {
   return "theme-" + (person.gender === "m" ? "m" : "f");
 }
 
+// Each person's photo lives in images/team photos/ (see "photo" in team-data.js).
+// If the photo is missing, the initial letter stays.
+const PHOTO_DIR = "images/team photos/";
+
 function avatar(person, size) {
   const a = el("span", "initial " + (size || ""), person.name.charAt(0));
   a.setAttribute("aria-hidden", "true");
+  if (person.photo) {
+    const img = new Image();
+    img.alt = person.name;
+    img.onload = () => {
+      a.textContent = "";
+      a.appendChild(img);
+      a.removeAttribute("aria-hidden");
+    };
+    img.src = PHOTO_DIR + encodeURIComponent(person.photo);
+  }
   return a;
 }
 
@@ -88,23 +102,12 @@ function renderPerson() {
   }
   document.body.classList.add(themeFor(person));
   document.title = person.name + " | Secret Santa";
-  $("pAvatar").textContent = person.name.charAt(0);
+  $("pAvatar").replaceWith(avatar(person, "xl"));
   $("pName").textContent = person.name;
   $("pTagline").textContent = person.tagline;
   $("pMessage").textContent = person.message;
   const grid = $("pInterests");
   person.interests.forEach((i) => grid.appendChild(interestCard(i)));
-
-  // Prev / next within the team order
-  const idx = TEAM.indexOf(person);
-  const prev = TEAM[(idx - 1 + TEAM.length) % TEAM.length];
-  const next = TEAM[(idx + 1) % TEAM.length];
-  const pl = $("prevLink");
-  pl.href = "person.html?id=" + encodeURIComponent(prev.id);
-  pl.textContent = "← " + prev.name;
-  const nl = $("nextLink");
-  nl.href = "person.html?id=" + encodeURIComponent(next.id);
-  nl.textContent = next.name + " →";
 }
 
 document.addEventListener("DOMContentLoaded", () => {

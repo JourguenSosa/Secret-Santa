@@ -267,14 +267,6 @@ function renderStatic() {
   const ig = $("interestGrid");
   CONFIG.interests.forEach((i) => ig.appendChild(card(i)));
 
-  const tn = $("teamNames");
-  TEAM.forEach((p, i) => {
-    if (i) tn.appendChild(document.createTextNode(" · "));
-    const a = el("a", "", p.name);
-    a.href = "person.html?id=" + encodeURIComponent(p.id);
-    tn.appendChild(a);
-  });
-
   const sl = $("setlist");
   CONFIG.setlist.forEach((s) => {
     const li = el("li");
