@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>A Virtual Secret Santa for Naidelyn</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <!-- Gift opening scene -->
+  <div id="gift" class="gift-scene">
+    <button id="giftBtn" class="gift" type="button" aria-label="Open your gift">
+      <span class="gift-lid"></span>
+      <span class="gift-box"></span>
+      <span class="gift-ribbon-v"></span>
+      <span class="gift-bow"></span>
+    </button>
+    <p class="gift-hint">Psst, Naidelyn... tap the gift</p>
+  </div>
+
+  <main id="app" class="app" hidden>
+    <header class="hero">
+      <img class="hero-photo" src="images/Nai.jpg" alt="Naidelyn smiling">
+      <p id="greeting" class="eyebrow"></p>
+      <h1>Merry Christmas,<br><span class="glow">Naidelyn</span></h1>
+      <p class="sub">A virtual gift from your Secret Santa. No wrapping paper, 100% heart.</p>
+      <div class="countdown" aria-live="off">
+        <div><strong id="cdD">0</strong><span>days</span></div>
+        <div><strong id="cdH">0</strong><span>hours</span></div>
+        <div><strong id="cdM">0</strong><span>min</span></div>
+        <div><strong id="cdS">0</strong><span>sec</span></div>
+      </div>
+      <p class="muted">until Christmas</p>
+    </header>
+
+    <section class="block reveal">
+      <h2>Your gift, three ways</h2>
+      <div class="tabs" role="tablist">
+        <button role="tab" class="tab active" data-tab="letter" aria-selected="true">A sweet letter</button>
+        <button role="tab" class="tab" data-tab="admire" aria-selected="false">What I admire</button>
+        <button role="tab" class="tab" data-tab="song" aria-selected="false">Your song</button>
+      </div>
+
+      <div id="panel-letter" class="panel active" role="tabpanel">
+        <div class="paper"><p id="letterText" class="letter"></p></div>
+        <p class="muted small">Tap the letter to skip the typing.</p>
+      </div>
+
+      <div id="panel-admire" class="panel" role="tabpanel">
+        <div id="admireGrid" class="grid"></div>
+      </div>
+
+      <div id="panel-song" class="panel" role="tabpanel">
+        <div class="song">
+          <div class="vinyl" aria-hidden="true"><span></span></div>
+          <div>
+            <h3 id="songTitle"></h3>
+            <p id="songArtist" class="muted"></p>
+            <p id="songWhy"></p>
+            <a id="songLink" class="btn" target="_blank" rel="noopener noreferrer" hidden>Listen now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block reveal">
+      <h2>Candidate profile</h2>
+      <p class="muted">Sourced, screened and approved by your Secret Santa.</p>
+      <div class="profile">
+        <div class="profile-head">
+          <img class="avatar" src="images/Nai.jpg" alt="Naidelyn">
+          <div>
+            <h3>Naidelyn</h3>
+            <p class="muted">Talent Acquisition Sourcer (legend)</p>
+          </div>
+          <div class="match"><strong>100%</strong><span>match</span></div>
+        </div>
+        <code id="boolean" class="boolean"></code>
+        <div id="skills" class="skills"></div>
+        <ul id="perks" class="perks"></ul>
+      </div>
+    </section>
+
+    <section class="block reveal">
+      <h2>Things I know about you</h2>
+      <div id="interestGrid" class="grid small-cards"></div>
+    </section>
+
+    <section class="block reveal">
+      <h2>El Concierto</h2>
+      <p class="muted">You saw Bad Bunny live, so your gift comes with a ticket.</p>
+      <div class="ticket">
+        <div class="ticket-main">
+          <p class="eyebrow">Admit one</p>
+          <h3>Naidelyn</h3>
+          <p class="muted">Section: Front row of every room you walk into</p>
+        </div>
+        <div class="ticket-stub"><span>VIP</span></div>
+      </div>
+      <h3 class="setlist-title">Your setlist</h3>
+      <ol id="setlist" class="setlist"></ol>
+    </section>
+
+    <footer class="foot">
+      <p>With love, your Secret Santa</p>
+      <button id="confettiBtn" class="btn" type="button">One more confetti</button>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
