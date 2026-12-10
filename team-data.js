@@ -113,6 +113,12 @@ const TEAM = [
     ]
   },
   {
+    id: "demetrius", name: "Demetrius", photo: "Demetrious.png", gender: "m", role: "member",
+    tagline: "Team member",
+    message: "",
+    interests: []
+  },
+  {
     id: "jourguen", name: "Jour", photo: "Jourguen.jpg", gender: "m", role: "member",
     tagline: "Team member",
     message: "Happy holidays! Time for games, great music and some well-earned rest with the dachshunds.",

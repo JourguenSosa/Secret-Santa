@@ -105,9 +105,18 @@ function renderPerson() {
   $("pAvatar").replaceWith(avatar(person, "xl"));
   $("pName").textContent = person.name;
   $("pTagline").textContent = person.tagline;
-  $("pMessage").textContent = person.message;
-  const grid = $("pInterests");
-  person.interests.forEach((i) => grid.appendChild(interestCard(i)));
+  if (person.message) {
+    $("pMessage").textContent = person.message;
+  } else {
+    $("pMessage").closest(".block").hidden = true;
+  }
+  if (person.interests.length) {
+    const grid = $("pInterests");
+    person.interests.forEach((i) => grid.appendChild(interestCard(i)));
+  } else {
+    $("pInterests").closest(".block").hidden = true;
+    $("comingSoon").hidden = false;
+  }
 }
 
 document.addEventListener("DOMContentLoaded", () => {
