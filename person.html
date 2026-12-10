@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Secret Santa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="person" class="team-page">
+  <main class="app">
+    <article id="person">
+      <header class="hero small-hero">
+        <span id="pAvatar" class="initial xl" aria-hidden="true"></span>
+        <p id="pTagline" class="eyebrow"></p>
+        <h1><span id="pName" class="glow"></span></h1>
+      </header>
+
+      <section class="block">
+        <div class="paper"><p id="pMessage" class="letter short"></p></div>
+      </section>
+
+      <section class="block">
+        <h2>Things I know about you</h2>
+        <div id="pInterests" class="grid small-cards"></div>
+      </section>
+
+      <nav class="person-nav" aria-label="Team navigation">
+        <a id="prevLink" class="btn ghost" href="team.html"></a>
+        <a class="btn" href="team.html">The team</a>
+        <a id="nextLink" class="btn ghost" href="team.html"></a>
+      </nav>
+    </article>
+
+    <section id="notFound" class="block" hidden>
+      <h2>Page not found</h2>
+      <p class="muted">We could not find that person.</p>
+      <a class="btn" href="team.html">Back to the team</a>
+    </section>
+  </main>
+
+  <script src="team-data.js"></script>
+  <script src="team.js"></script>
+</body>
+</html>

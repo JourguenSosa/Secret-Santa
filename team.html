@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>The Team | Secret Santa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="team" class="team-page">
+  <main class="app">
+    <header class="hero small-hero">
+      <p class="eyebrow">Secret Santa</p>
+      <h1>The <span class="glow">Team</span></h1>
+      <p class="sub">Tap a name to see their page.</p>
+    </header>
+
+    <section class="block">
+      <h2>Manager</h2>
+      <div id="managerRow" class="people-row"></div>
+    </section>
+
+    <section class="block">
+      <h2>Leads</h2>
+      <p class="muted small">Reporting to Laiza</p>
+      <div id="leadsRow" class="people-row"></div>
+    </section>
+
+    <section class="block">
+      <h2>Team members</h2>
+      <div id="membersGrid" class="people-grid"></div>
+    </section>
+
+    <footer class="foot">
+      <a class="btn" href="index.html">Back to Naidelyn</a>
+    </footer>
+  </main>
+
+  <script src="team-data.js"></script>
+  <script src="team.js"></script>
+</body>
+</html>
