@@ -115,8 +115,15 @@ const TEAM = [
   {
     id: "demetrius", name: "Demetrius", photo: "Demetrious.png", gender: "m", role: "member",
     tagline: "Team member",
-    message: "",
-    interests: []
+    message: "Wishing you great adventures, a few strikes and plenty of time with family and friends this Christmas.",
+    interests: [
+      { img: "books", title: "Books", text: "Always reading" },
+      { img: "traveling", title: "Traveling", text: "Exploring new places" },
+      { img: "bowling", title: "Bowling", text: "Going for strikes" },
+      { img: "pool", title: "Shooting pool", text: "Rack 'em up" },
+      { img: "explore", title: "Trying new things", text: "Always down for something new" },
+      { img: "family", title: "Family & friends", text: "Enjoying life together" }
+    ]
   },
   {
     id: "jourguen", name: "Jour", photo: "Jourguen.jpg", gender: "m", role: "member",

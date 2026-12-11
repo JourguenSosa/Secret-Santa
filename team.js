@@ -15,7 +15,7 @@ const EMOJI = {
   headphones: "🎧", universe: "✨", ocean: "🌊", fractal: "🌀", pinkflowers: "🌸", romance: "💌",
   travel: "🧳", plants: "🪴", woods: "🌳", sunrise: "🌄", anime: "📺", beach: "🏖️",
   kitchengarden: "🥕", roadtrip: "🚗", lego: "🧱", cultures: "🌍", dance: "💃", lotr: "💍",
-  wine: "🍷", mimosa: "🥂", stadium: "🏟️", traveling: "✈️"
+  wine: "🍷", mimosa: "🥂", stadium: "🏟️", traveling: "✈️", bowling: "🎳", pool: "🎱", explore: "🧭"
 };
 
 const $ = (id) => document.getElementById(id);
