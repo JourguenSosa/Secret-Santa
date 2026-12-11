@@ -40,7 +40,7 @@ const TEAM = [
       { img: "kitchengarden", title: "Kitchen gardening", text: "Fresh from home" },
       { img: "roadtrip", title: "Road trips", text: "Driving is the fun part" },
       { img: "running", title: "Morning jogging", text: "Early and energized" },
-      { img: "plants", title: "An organised home", text: "Everything in its place" }
+      { img: "organizedhome", title: "An organised home", text: "Everything in its place" }
     ]
   },
   {
@@ -52,7 +52,7 @@ const TEAM = [
       { img: "cultures", title: "Cultures", text: "Always learning" },
       { img: "mountains", title: "Mountains", text: "Big views" },
       { img: "beach", title: "Beaches", text: "Sun and sea" },
-      { img: "nature", title: "Greenery", text: "The beauty of nature" },
+      { img: "greenery", title: "Greenery", text: "The beauty of nature" },
       { img: "headphones", title: "Music", text: "Good tunes" }
     ]
   },
@@ -67,7 +67,7 @@ const TEAM = [
       { img: "pizza", title: "Pizza", text: "Any day" },
       { img: "beer", title: "Beer", text: "Cheers" },
       { img: "coffee", title: "Coffee", text: "Absolutely loved" },
-      { img: "concert", title: "Music", text: "The Warning, Bandalos Chinos, Perrozompopo" }
+      { img: "guitar", title: "Music", text: "Guitar, The Warning, Bandalos Chinos, Perrozompopo" }
     ]
   },
   {
@@ -176,7 +176,7 @@ const TEAM = [
       { img: "cookies", title: "Decorating cookies", text: "Sweet creativity" },
       { img: "movies", title: "Movies", text: "Cozy nights" },
       { img: "instantcamera", title: "Instant photos", text: "Photo albums forever" },
-      { img: "concert", title: "Harry Styles", text: "A huge fan" }
+      { img: "harrystyles", title: "Harry Styles", text: "A huge fan" }
     ]
   },
   {
@@ -221,7 +221,7 @@ const TEAM = [
     interests: [
       { img: "anime", title: "Anime & K-dramas", text: "And sitcoms too" },
       { img: "headphones", title: "Music", text: "Latin lately" },
-      { img: "gym", title: "Gym & running", text: "Staying strong" },
+      { img: "gym2", title: "Gym & running", text: "Staying strong" },
       { img: "beach", title: "Beaches", text: "Summer all year" },
       { img: "family", title: "Family & friends", text: "Best company" }
     ]
@@ -235,7 +235,7 @@ const TEAM = [
       { img: "cultures", title: "New cultures", text: "And new food" },
       { img: "headphones", title: "Music", text: "A big love" },
       { img: "movies", title: "Rom-coms", text: "Favorite movies" },
-      { img: "gym", title: "Gym & friends", text: "Her way to de-stress" },
+      { img: "gym2", title: "Gym & friends", text: "Her way to de-stress" },
       { img: "traveling", title: "Around the world", text: "The big dream" }
     ]
   },
