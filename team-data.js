@@ -191,8 +191,8 @@ const TEAM = [
     ]
   },
   {
-    id: "millena", name: "Millena", photo: "Millena.jpg", gender: "f", role: "member",
-    tagline: "Team member",
+    id: "millena", name: "Millena", photo: "Millena.jpg", gender: "f", role: "lead",
+    tagline: "Team lead",
     message: "Wishing you soft pink moments, blooming gardens and a very romantic Christmas.",
     interests: [
       { img: "pinkflowers", title: "Pink touches", text: "Subtle and sweet" },
@@ -225,6 +225,12 @@ const TEAM = [
       { img: "beach", title: "Beaches", text: "Summer all year" },
       { img: "family", title: "Family & friends", text: "Best company" }
     ]
+  },
+  {
+    id: "ru", name: "Ru", photo: "Ru.jpg", gender: "m", role: "member",
+    tagline: "Team member",
+    message: "",
+    interests: []
   },
   {
     id: "valery", name: "Vale", photo: "Valery.jpg", gender: "f", role: "member",
